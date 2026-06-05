@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ════════════════════════════════════════════════════════════════════
+     A POST.  Copy this file for each new post (give it a new filename).
+     Fill in the title, description, date, tags, and body.  ← EDIT marks the spots.
+     ════════════════════════════════════════════════════════════════════ -->
+
+<title>Hello, clowns</title>                                   <!-- ← EDIT: post title -->
+<!-- The indexer uses this as the post body in the feed, so make it the real text. -->
+<meta name="description" content="My first post on clown.business. The honk finds the clown.">  <!-- ← EDIT -->
+<!-- This date makes it a Post (shows in the feed, newest first). -->
+<meta property="article:published_time" content="2026-06-04T12:00:00Z">  <!-- ← EDIT: ISO date -->
+
+<!-- Ask clown.business to index THIS post page. -->
+<link rel="preload" as="fetch"
+      href="https://api.clown.business/?uri=https://your-site.com/posts/hello-clowns.html">  <!-- ← EDIT URL -->
+
+<style>
+  :root { --ink:#1a1a1a; --muted:#666; --line:#e5e5e5; --blue:#0A66C2; --tint:#e8f0fa; }
+  body { font:17px/1.65 system-ui,sans-serif; max-width:640px; margin:0 auto; padding:2.5rem 1.25rem; color:var(--ink); }
+  a { color: var(--blue); }
+  .meta { color:var(--muted); font-size:.85rem; font-family:ui-monospace,monospace; }
+  h1 { font-size:1.7rem; margin:.25rem 0 1rem; }
+  .tags a { display:inline-block; background:var(--tint); color:var(--blue); padding:2px 10px; border-radius:999px; font-size:.85rem; font-weight:700; text-decoration:none; margin:1rem .25rem 0 0; }
+  h2 { font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:2.5rem 0 .5rem; }
+  .octo-backlinks { display:block; }
+  .octo-bl-list { list-style:none; padding:0; margin:.3rem 0; }
+  .octo-bl-list li { padding:.4rem 0; border-bottom:1px solid var(--line); }
+  .octo-bl-list li:last-child { border:0; }
+  .octo-bl-verb { color:var(--muted); font-size:.82rem; }
+  .octo-bl-msg { color:var(--muted); font-style:italic; }
+</style>
+</head>
+<body>
+
+<p class="meta"><a href="../index.html">← Bozo the Clown</a> · <time>June 4, 2026</time></p> <!-- ← EDIT -->
+<h1>Hello, clowns</h1>                                          <!-- ← EDIT -->
+
+<article>
+  <!-- ← EDIT: your post, any HTML you like -->
+  <p>Humbled and honored to file my first dispatch on clown.business. Fourteen years
+     of dedicated pratfalls and the squeaky horn that started it all.</p>
+  <p>If you're early in your clowning career: the honk finds the clown, not the other way around.</p>
+</article>
+
+<!-- Tag this post — each link is a clown.business hashtag. -->
+<div class="tags">
+  <a rel="octo:octothorpes" href="https://api.clown.business/~/pratfalls">#pratfalls</a>   <!-- ← EDIT -->
+  <a rel="octo:octothorpes" href="https://api.clown.business/~/honking">#honking</a>        <!-- ← EDIT -->
+</div>
+
+<!-- Reply to / honk another post by adding a rel link (uncomment & point at a real post):
+     <a rel="octo:cites" href="https://someone.clown.business/posts/their-post">replying to…</a>
+     <a rel="octo:bookmarks" href="https://someone.clown.business/posts/their-post">♪ honk</a>  -->
+
+<!-- LIVE: honks, comments & reposts of THIS post, pulled from clown.business in real time.
+     One fetch (get/everything/linked); each block filters to its kind via data-octo-kind. -->
+<h2>Honks</h2>
+<div class="octo-backlinks" data-octo-server="https://api.clown.business" data-octo-kind="honk" data-octo-empty="No honks yet."></div>
+
+<h2>Comments</h2>
+<div class="octo-backlinks" data-octo-server="https://api.clown.business" data-octo-kind="comment" data-octo-empty="No comments yet."></div>
+
+<h2>Reposts</h2>
+<div class="octo-backlinks" data-octo-server="https://api.clown.business" data-octo-kind="repost" data-octo-empty="No reposts yet."></div>
+
+<!-- Backlinks (honks, comments, reposts) — one shared module, hydrates every .octo-backlinks. -->
+<script src="https://www.clown.business/octo-backlinks.js"></script>
+</body>
+</html>
